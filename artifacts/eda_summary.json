@@ -1,0 +1,57 @@
+{
+  "n_rows": 48790,
+  "n_columns": 15,
+  "missing_values": 6456,
+  "duplicate_rows": 0,
+  "target_counts": {
+    "0": 37109,
+    "1": 11681
+  },
+  "target_rate": 0.23941381430621028,
+  "age_stats": {
+    "count": 48790.0,
+    "mean": 38.65,
+    "std": 13.71,
+    "min": 17.0,
+    "25%": 28.0,
+    "50%": 37.0,
+    "75%": 48.0,
+    "max": 90.0
+  },
+  "hours_stats": {
+    "count": 48790.0,
+    "mean": 40.43,
+    "std": 12.39,
+    "min": 1.0,
+    "25%": 40.0,
+    "50%": 40.0,
+    "75%": 45.0,
+    "max": 99.0
+  },
+  "sex_counts": {
+    "Male": 32614,
+    "Female": 16176
+  },
+  "race_counts": {
+    "White": 41714,
+    "Black": 4683,
+    "Asian-Pac-Islander": 1517,
+    "Amer-Indian-Eskimo": 470,
+    "Other": 406
+  },
+  "education_counts": {
+    "HS-grad": 15770,
+    "Some-college": 10863,
+    "Bachelors": 8013,
+    "Masters": 2656,
+    "Assoc-voc": 2060
+  },
+  "native_country_top": {
+    "United-States": 43792,
+    "Mexico": 943,
+    "Philippines": 294,
+    "Germany": 206,
+    "Puerto-Rico": 184
+  },
+  "capital_gain_nonzero_share": 0.08270137323221971
+}

@@ -1,0 +1,12 @@
+route:
+  receiver: "webhook-notify"
+  group_by: ["alertname"]
+  group_wait: 10s
+  group_interval: 30s
+  repeat_interval: 1h
+
+receivers:
+  - name: "webhook-notify"
+    webhook_configs:
+      - url: "http://notify-receiver:9000/alerts"
+        send_resolved: true

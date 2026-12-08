@@ -1,0 +1,20 @@
+{
+  "drifted_columns": [
+    "age",
+    "education_num",
+    "capital_gain",
+    "hours_per_week",
+    "workclass",
+    "education",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native_country"
+  ],
+  "drift_share": 0.85714,
+  "drift_detected": true,
+  "threshold": 0.4,
+  "trigger_retrain": true
+}

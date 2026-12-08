@@ -1,0 +1,11 @@
+{
+  "reference_rows": 29274,
+  "current_rows": 19516,
+  "reference_target_rate": 0.2394,
+  "current_target_rate": 0.35,
+  "reference_age_mean": 38.69,
+  "current_age_mean": 44.39,
+  "age_drift_years": 5,
+  "age_drift_noise": 2.0,
+  "target_positive_rate": 0.35
+}

@@ -1,0 +1,12 @@
+{
+  "registered_model": "adult_income_classifier",
+  "run_id": "7d1c3b69514c4c2bab1b39415e152981",
+  "version": 3,
+  "stage": "Staging",
+  "model_uri": "runs:/7d1c3b69514c4c2bab1b39415e152981/model",
+  "metrics": {
+    "roc_auc": 0.93512,
+    "ci_low": 0.9286,
+    "ci_high": 0.94105
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "log_path": "/app/artifacts/ab/requests.csv",
+  "n_total": 54030,
+  "groups": {
+    "A": {
+      "accuracy": 0.8442,
+      "precision": 0.85274,
+      "recall": 0.66836,
+      "f1": 0.74938,
+      "roc_auc": 0.93047,
+      "positive_rate": 0.27316,
+      "n": 27098
+    },
+    "B": {
+      "accuracy": 0.84383,
+      "precision": 0.79412,
+      "recall": 0.75537,
+      "f1": 0.77426,
+      "roc_auc": 0.92302,
+      "positive_rate": 0.33726,
+      "n": 26932
+    }
+  },
+  "tests": {
+    "accuracy": {
+      "p1": 0.8442,
+      "p2": 0.84383,
+      "diff": -0.00037,
+      "ci_low": -0.00649,
+      "ci_high": 0.00575,
+      "z": -0.11731,
+      "p_value": 0.906615,
+      "significant": false
+    },
+    "positive_rate": {
+      "p1": 0.27316,
+      "p2": 0.33726,
+      "diff": 0.0641,
+      "ci_low": 0.05635,
+      "ci_high": 0.07185,
+      "z": 16.17926,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "chi_square_accuracy": {
+      "chi2": 0.01112,
+      "p_value": 0.916017,
+      "significant": false
+    },
+    "ttest_proba": {
+      "t_stat": -12.36191,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "roc_auc": {
+      "auc_a": 0.93047,
+      "auc_b": 0.92302,
+      "mean_diff": -0.00744,
+      "ci_low": -0.01151,
+      "ci_high": -0.00334,
+      "p_value": 0.0,
+      "significant": true
+    }
+  },
+  "verdict": "\u041c\u043e\u0434\u0435\u043b\u044c B \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u0437\u043d\u0430\u0447\u0438\u043c\u043e \u0445\u0443\u0436\u0435 \u0431\u0430\u0437\u043e\u0432\u043e\u0439 A \u2014 \u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c A \u0432 Production."
+}

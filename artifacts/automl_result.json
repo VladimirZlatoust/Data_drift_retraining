@@ -1,0 +1,110 @@
+{
+  "metric": "auc",
+  "leaderboard": [
+    {
+      "Model": "Extreme Gradient Boosting",
+      "Accuracy": 0.8538,
+      "AUC": 0.9321,
+      "Recall": 0.7928,
+      "Prec.": 0.7902,
+      "F1": 0.7914,
+      "Kappa": 0.6789,
+      "MCC": 0.6789,
+      "TT (Sec)": 0.261
+    },
+    {
+      "Model": "CatBoost Classifier",
+      "Accuracy": 0.852,
+      "AUC": 0.932,
+      "Recall": 0.7811,
+      "Prec.": 0.7932,
+      "F1": 0.787,
+      "Kappa": 0.6736,
+      "MCC": 0.6738,
+      "TT (Sec)": 2.065
+    },
+    {
+      "Model": "Light Gradient Boosting Machine",
+      "Accuracy": 0.8542,
+      "AUC": 0.9308,
+      "Recall": 0.7931,
+      "Prec.": 0.791,
+      "F1": 0.792,
+      "Kappa": 0.6797,
+      "MCC": 0.6798,
+      "TT (Sec)": 145.95
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "Accuracy": 0.8557,
+      "AUC": 0.9295,
+      "Recall": 0.7992,
+      "Prec.": 0.7909,
+      "F1": 0.7949,
+      "Kappa": 0.6837,
+      "MCC": 0.6838,
+      "TT (Sec)": 0.853
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8059,
+      "AUC": 0.8836,
+      "Recall": 0.6748,
+      "Prec.": 0.7466,
+      "F1": 0.7087,
+      "Kappa": 0.5637,
+      "MCC": 0.5655,
+      "TT (Sec)": 1.242
+    }
+  ],
+  "interval_estimates": [
+    {
+      "algorithm_id": "catboost",
+      "algorithm": "CatBoost",
+      "metric": "auc",
+      "mean": 0.93512,
+      "ci_low": 0.9286,
+      "ci_high": 0.94105
+    },
+    {
+      "algorithm_id": "rf",
+      "algorithm": "Random Forest",
+      "metric": "auc",
+      "mean": 0.93467,
+      "ci_low": 0.92788,
+      "ci_high": 0.94112
+    },
+    {
+      "algorithm_id": "lightgbm",
+      "algorithm": "LightGBM",
+      "metric": "auc",
+      "mean": 0.93373,
+      "ci_low": 0.92723,
+      "ci_high": 0.93969
+    },
+    {
+      "algorithm_id": "xgboost",
+      "algorithm": "XGBoost",
+      "metric": "auc",
+      "mean": 0.9333,
+      "ci_low": 0.92684,
+      "ci_high": 0.93942
+    },
+    {
+      "algorithm_id": "lr",
+      "algorithm": "Logistic Regression",
+      "metric": "auc",
+      "mean": 0.88756,
+      "ci_low": 0.87843,
+      "ci_high": 0.89576
+    }
+  ],
+  "best_model_name": "CatBoost",
+  "best_model_algorithm": "CatBoost",
+  "significance_test": {
+    "performed": false
+  },
+  "n_fit": 14637,
+  "n_test": 4879,
+  "n_boot": 2000
+}

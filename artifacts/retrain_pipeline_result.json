@@ -1,0 +1,131 @@
+{
+  "drift": {
+    "drifted_columns": [
+      "age",
+      "education_num",
+      "capital_gain",
+      "hours_per_week",
+      "workclass",
+      "education",
+      "marital_status",
+      "occupation",
+      "relationship",
+      "race",
+      "sex",
+      "native_country"
+    ],
+    "drift_share": 0.85714,
+    "drift_detected": true,
+    "threshold": 0.4,
+    "trigger_retrain": true
+  },
+  "retrained": true,
+  "best_model": "CatBoost",
+  "registry": {
+    "registered_model": "adult_income_classifier",
+    "run_id": "7d1c3b69514c4c2bab1b39415e152981",
+    "version": 3,
+    "stage": "Staging",
+    "model_uri": "runs:/7d1c3b69514c4c2bab1b39415e152981/model",
+    "metrics": {
+      "roc_auc": 0.93512,
+      "ci_low": 0.9286,
+      "ci_high": 0.94105
+    }
+  },
+  "promotion": {
+    "registered_model": "adult_income_classifier",
+    "version": 3,
+    "roc_auc": 0.93512,
+    "threshold": 0.85,
+    "promoted": true,
+    "stage": "Production"
+  },
+  "ab": {
+    "sample_size": {
+      "p1_baseline": 0.2,
+      "p2_target": 0.23,
+      "mde": 0.03,
+      "alpha": 0.05,
+      "power": 0.8,
+      "z_alpha": 1.95996,
+      "z_beta": 0.84162,
+      "n_per_group": 2943,
+      "n_total": 5886
+    },
+    "load": {
+      "n_requests": 5886,
+      "workers": 16,
+      "elapsed_sec": 108.31
+    },
+    "n_a": 5913,
+    "n_b": 5859,
+    "analysis": {
+      "log_path": "/app/artifacts/ab/requests.csv",
+      "n_total": 54030,
+      "groups": {
+        "A": {
+          "accuracy": 0.8442,
+          "precision": 0.85274,
+          "recall": 0.66836,
+          "f1": 0.74938,
+          "roc_auc": 0.93047,
+          "positive_rate": 0.27316,
+          "n": 27098
+        },
+        "B": {
+          "accuracy": 0.84383,
+          "precision": 0.79412,
+          "recall": 0.75537,
+          "f1": 0.77426,
+          "roc_auc": 0.92302,
+          "positive_rate": 0.33726,
+          "n": 26932
+        }
+      },
+      "tests": {
+        "accuracy": {
+          "p1": 0.8442,
+          "p2": 0.84383,
+          "diff": -0.00037,
+          "ci_low": -0.00649,
+          "ci_high": 0.00575,
+          "z": -0.11731,
+          "p_value": 0.906615,
+          "significant": false
+        },
+        "positive_rate": {
+          "p1": 0.27316,
+          "p2": 0.33726,
+          "diff": 0.0641,
+          "ci_low": 0.05635,
+          "ci_high": 0.07185,
+          "z": 16.17926,
+          "p_value": 0.0,
+          "significant": true
+        },
+        "chi_square_accuracy": {
+          "chi2": 0.01112,
+          "p_value": 0.916017,
+          "significant": false
+        },
+        "ttest_proba": {
+          "t_stat": -12.36191,
+          "p_value": 0.0,
+          "significant": true
+        },
+        "roc_auc": {
+          "auc_a": 0.93047,
+          "auc_b": 0.92302,
+          "mean_diff": -0.00744,
+          "ci_low": -0.01151,
+          "ci_high": -0.00334,
+          "p_value": 0.0,
+          "significant": true
+        }
+      },
+      "verdict": "\u041c\u043e\u0434\u0435\u043b\u044c B \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u0437\u043d\u0430\u0447\u0438\u043c\u043e \u0445\u0443\u0436\u0435 \u0431\u0430\u0437\u043e\u0432\u043e\u0439 A \u2014 \u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c A \u0432 Production."
+    }
+  },
+  "elapsed_sec": 3157.5
+}

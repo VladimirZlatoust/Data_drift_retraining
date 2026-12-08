@@ -1,0 +1,67 @@
+{
+  "cv_metrics": {
+    "accuracy": 0.8740315638450502,
+    "precision": 0.7866390471258415,
+    "recall": 0.6502011814057016,
+    "f1": 0.7119422572178478,
+    "roc_auc": 0.9296275604200722
+  },
+  "holdout_metrics": {
+    "accuracy": 0.8745696015740285,
+    "precision": 0.7829804560260586,
+    "recall": 0.6585616438356164,
+    "f1": 0.7154017857142857,
+    "roc_auc": 0.9287944194101823,
+    "n_trees": 400
+  },
+  "best_params": {
+    "iterations": 400,
+    "learning_rate": 0.1,
+    "depth": 6,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "random_seed": 42,
+    "verbose": false,
+    "thread_count": 8
+  },
+  "tuning_top5": [
+    {
+      "params": {
+        "depth": 6,
+        "learning_rate": 0.1
+      },
+      "roc_auc": 0.9255965518827806
+    },
+    {
+      "params": {
+        "depth": 4,
+        "learning_rate": 0.1
+      },
+      "roc_auc": 0.9250211061496338
+    },
+    {
+      "params": {
+        "depth": 8,
+        "learning_rate": 0.05
+      },
+      "roc_auc": 0.9244353402249399
+    },
+    {
+      "params": {
+        "depth": 8,
+        "learning_rate": 0.1
+      },
+      "roc_auc": 0.9241538841588914
+    },
+    {
+      "params": {
+        "depth": 6,
+        "learning_rate": 0.05
+      },
+      "roc_auc": 0.9236825365683767
+    }
+  ],
+  "n_rows": 48790,
+  "elapsed_sec": 214.9
+}

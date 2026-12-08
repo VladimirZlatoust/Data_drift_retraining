@@ -1,0 +1,8 @@
+# «Чистый» образ Airflow без ML-зависимостей.
+# Тяжёлый ML-процесс (PyCaret/MLflow/Flask) выполняется в отдельном сервисе
+# retrain-runner; DAG обращается к нему по HTTP. Это исключает конфликты
+# зависимостей (sqlalchemy/flask) между Airflow и MLflow/PyCaret.
+FROM apache/airflow:2.10.5-python3.11
+
+USER airflow
+WORKDIR /opt/airflow

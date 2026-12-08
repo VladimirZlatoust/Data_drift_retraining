@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cbm binary
+*.pptx binary
+*.png binary
+*.mkv filter=lfs diff=lfs merge=lfs -text

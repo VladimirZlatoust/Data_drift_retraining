@@ -1,0 +1,29 @@
+groups:
+  - name: drift-monitor-alerts
+    rules:
+      - alert: HighDataDrift
+        expr: drift_detected_columns_share > 0.4
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Data drift detected (share {{ $value | humanizePercentage }})"
+          description: "{{ $value | humanizePercentage }} of monitored columns drifted. Age drift and target drift were injected into the working split."
+
+      - alert: FairnessBiasDetected
+        expr: fairness_disparate_impact < 0.8
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Fairness bias detected on attribute 'sex'"
+          description: "Disparate impact is {{ $value }} (below the 0.8 threshold). Selection rate differs between Male and Female groups."
+
+      - alert: ModelQualityDegraded
+        expr: model_roc_auc < 0.85
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Model ROC AUC dropped below 0.85"
+          description: "Current ROC AUC is {{ $value }}."

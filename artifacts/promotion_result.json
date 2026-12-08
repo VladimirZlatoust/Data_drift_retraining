@@ -1,0 +1,8 @@
+{
+  "registered_model": "adult_income_classifier",
+  "version": 3,
+  "roc_auc": 0.93512,
+  "threshold": 0.85,
+  "promoted": true,
+  "stage": "Production"
+}

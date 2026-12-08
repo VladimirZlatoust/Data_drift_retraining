@@ -1,0 +1,8 @@
+{
+  "n_total": 5886,
+  "n_source_rows": 48790,
+  "with_replacement": false,
+  "seed": 49,
+  "apply_drift": true,
+  "target_rate": 0.34998
+}
