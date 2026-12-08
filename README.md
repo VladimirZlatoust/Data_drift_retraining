@@ -170,4 +170,4 @@ docker compose up -d
 
 `artifacts/drift_check.json`, `automl_result.json`, `registry_result.json`,
 `promotion_result.json`, `ab_analysis.json`, `retrain_pipeline_result.json`,
-лог `artifacts/ab/requests.csv`. Отчёт: `REPORT.md`. Сценарий: `DEMO_SCRIPT_RETRAIN.md`.
+лог `artifacts/ab/requests.csv`. Отчёт: `REPORT.md`.
